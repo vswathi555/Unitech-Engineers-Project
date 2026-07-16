@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electro Mechanical</title>
+  <!-- Stylesheets -->
+  <link href="css/bootstrap.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link
+     href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+     rel="stylesheet"/>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"/>
+  <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&display=swap"rel="stylesheet"/>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+  <link rel="icon" href="images/favicon.png" type="image/x-icon" />
+    <!-- Responsive -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+  <style>
+    .tt-breadcrumb
+    {
+      position: relative;
+      background-repeat: no-repeat !important;
+      background-size: 50% 100% !important;
+      padding: 100px 100px 100px 100px;
+      height: 225px;
+    }
+    .tt-breadcrumb::before 
+    {
+      background: rgba(17, 17, 17, 0.65) none repeat scroll 0 0;
+      content: " ";
+      height: 100%;
+      left: 0;
+      position: absolute;
+      top: 0;
+      width: 100%;
+      z-index: 0;
+    }
+    .tt-breadcrumb ul 
+    {
+      display: -ms-flexbox;
+      display: -webkit-flex;
+      display: flex;
+      -webkit-flex-direction: row;
+      -ms-flex-direction: row;
+      flex-direction: row;
+      -webkit-flex-wrap: wrap;
+      -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+      -webkit-justify-content: flex-start;
+      -ms-flex-pack: start;
+      justify-content: flex-start;
+      -webkit-align-content: center;
+      -ms-flex-line-pack: center;
+      align-content: center;
+      -webkit-align-items: center;
+      -ms-flex-align: center;
+      align-items: center;
+    }
+    .tt-breadcrumb ul li:first-child 
+    {
+      padding-left: 0;
+    }
+    .tt-breadcrumb ul li
+    {
+      color: #fff !important;
+      font-size: 22px;
+      padding: 4px 6px 4px 15px;
+      position: relative;
+    }
+    .tt-breadcrumb ul li a 
+    {
+      color: #fff !important;
+      font-size: 22px;
+    }
+    .tt-breadcrumb ul li:not(:first-child):before 
+    {
+      content: '/';
+      position: absolute;
+      display: inline-block;
+      left: 0;
+      top: 4px;
+    }
+  </style>
+
+
+</head>
+<body>
+  <div class="cursor"></div>
+    <!-- PageWrapper -->
+    <div class="page-wrapper">
+      <!-- Preloader -->
+      <div class="loader-wrap">
+        <div class="preloader">
+          <div class="preloader-close">x</div>
+          <div id="handle-preloader" class="handle-preloader">
+            <div class="animation-preloader">
+              <div class="spinner"></div>
+              <div class="txt-loading">
+                <span data-text-preloader="U" class="letters-loading"> U </span>
+                <span data-text-preloader="N" class="letters-loading"> N </span>
+                <span data-text-preloader="I" class="letters-loading"> I </span>
+                <span data-text-preloader="T" class="letters-loading"> T </span>
+                <span data-text-preloader="E" class="letters-loading"> E </span>
+                <span data-text-preloader="C" class="letters-loading"> C </span>
+                <span data-text-preloader="H" class="letters-loading"> H </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Preloader End -->
+      <!-- scrollToTop start -->
+      <div class="progress-wrap active-progress">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+          <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+          style="transition: stroke-dashoffset 10ms linear 0s;stroke-dasharray: 307.919px, 307.919px;stroke-dashoffset: 228.265px;"></path>
+        </svg>
+      </div>
+      <!-- ScrollToTop end -->
+      <!-- Main Header / Header Style Three -->
+      <header class="main-header header-style-three">
+        <!-- Header Upper -->
+        <div class="header-lower">
+          <div class="auto-container">
+            <div class="inner-container d-flex justify-content-between align-items-center flex-wrap clearfix">
+              <div class="pull-left logo-box">
+                <div class="logo">
+                  <a style="width: 150px;"href="index.html"><img src="./images/UE (1).jpg" alt="" title="Industo"/></a>
+                </div>
+              </div>
+              <div class="nav-outer">
+                <!-- Mobile Navigation Toggler -->
+                <div class="mobile-nav-toggler">
+                  <span class="icon flaticon-menu-3"></span>
+                </div>
+                <!-- Main Menu -->
+                <nav class="main-menu navbar-expand-md">
+                  <div class="navbar-header">
+                    <!-- Toggle Button -->
+                    <button
+                      class="navbar-toggler"
+                      type="button"
+                      data-toggle="collapse"
+                      data-target="#navbarSupportedContent"
+                      aria-controls="navbarSupportedContent"
+                      aria-expanded="false"
+                      aria-label="Toggle navigation">
+                      <span class="icon-bar"></span>
+                      <span class="icon-bar"></span>
+                      <span class="icon-bar"></span>
+                    </button>
+                  </div>
+                  <div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
+                    <ul class="navigation clearfix">
+                      <li>
+                        <a href="index.html">Home</a>
+                      </li>
+                      <li class="dropdown"><a href="">About Us</a>
+                        <ul class="down">
+                          <li><a href="./company_profile.html">Company Profile</a></li>
+                          <li><a href="Research_Development.html">Research & Development</a></li>
+                          <li><a href="certificates.html">Certificate</a></li>
+                          <li><a href="boardmembers.html">Board Members</a></li>
+                        </ul>
+                      </li>
+                      <li>
+                        <a href="services.html">Services</a>
+                      </li>
+                      <li class="dropdown"><a href="">Products</a>
+                        <ul class="down">
+                          <li><a href="mechanical.html">Mechanical</a></li>
+                          <li><a href="electro_mechanical.html">Electro Mechanical</a></li>
+                          <li><a href="electronics.html">Electronics</a></li>
+                        </ul>    
+                      </li>
+                      <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                  </div>
+                </nav>
+              </div>
+              <!-- Main Menu End-->
+              <div class="outer-box clearfix">
+                <!-- Btn Box -->
+                <div class="btn-box">
+                  <a href="contact.html" class="theme-btn btn-style-eight clearfix">
+                    <span class="btn-wrap">
+                      <span class="text-one">Get A Quote</span>
+                      <span class="text-two">Get A Quote</span>
+                    </span>
+                      <span class="plus flaticon-plus"></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+         <!--End Header Upper-->
+        <!-- Sticky Header  -->
+        <div class="sticky-header">
+          <div class="auto-container clearfix"> 
+            <!--Logo-->
+            <div class="logo pull-left">
+              <a href="index.html" title="">
+                <img src="./images/logo-2.png" alt="" title=""/>
+              </a>
+            </div>
+            <!-- Right Col -->
+            <div class="pull-right">
+              <!-- Main Menu -->
+              <nav class="main-menu">
+                <!--Keep This Empty / Menu will come through Javascript-->
+              </nav>
+              <!-- Main Menu End-->
+              <!-- Mobile Navigation Toggler -->
+              <div class="mobile-nav-toggler">
+                <span class="icon flaticon-menu-3"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- End Sticky Menu -->
+        <!-- Mobile Menu  -->
+        <div class="mobile-menu">
+          <div class="menu-backdrop"></div>
+          <div class="close-btn"><span class="icon fa fa-close"></span>
+          </div>
+          <nav class="menu-box">
+            <div class="nav-logo">
+              <a href="index.html">
+                <img src="images/logo.png" alt="" title=""/>
+              </a>
+            </div>
+            <div class="menu-outer">
+              <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
+            </div>
+          </nav>
+        </div>
+          <!-- End Mobile Menu -->
+      </header>
+        <!-- End Main Header -->
+        <div class="tt-breadcrumb" style="background: url(./images/missile1.jpg);">
+          <div class="container">
+            <ul>
+              <li><a href="index.html"><i class="fa fa-home"></i> </a></li>
+              <li>Electro Mechanical Products</li>
+            </ul>
+          </div>
+        </div>
+        <section class="inner_pages">
+          <div class="products_inner_sec">
+            <div class="container">
+              <div class="row">
+                 <h4>Electro Mechanical Products</h4>
+                <div class="tab">
+                  <div class="details-panel">
+                    <div class="panel-group theme-accordion" id="accordion">
+                      <div class="panel">
+                        <div class="panel-heading ">
+                          <h6 class="panel-title">
+                            <a data-toggle="collapse" data-parent="#accordion" href="#collapse1">
+                              Mechanical</a>
+                          </h6>
+                        </div> 
+                        <div id="collapse1" class="panel-collapse collapse ">
+                          <div class="panel-body">
+                            <button class="tablinks" id="mec_1" onclick="window.location.href='./Mechanical.html';">CENTER LATHE SHIMA 6 FEET TURNINGMACHINE</button>
+                            <button class="tablinks" id="mec_2" onclick="window.location.href='./Mechanical.html';">CNC MILLING BFW-BMV 50</button>
+                            <button class="tablinks" id="mec_3" onclick="window.location.href='./Mechanical.html';">CNC MILLING COSMOS-CVM 800</button>
+                            <button class="tablinks" id="mec_4" onclick="window.location.href='./Mechanical.html';">CNC WIRE EDM-DK7732</button>
+                            <button class="tablinks" id="mec_5" onclick="window.location.href='./Mechanical.html';">TURNING LMW-LX20N TL5</button>
+                            <button class="tablinks" id="mec_6" onclick="window.location.href='./Mechanical.html';">CNC MILLING BFW-XTRON</button>
+                            <button class="tablinks" id="mec_7" onclick="window.location.href='./Mechanical.html';">CNC MILLING SURYA VF 30 CNC-VS</button>
+                            <button class="tablinks" id="mec_8" onclick="window.location.href='./Mechanical.html';">CNC MILLING BFW-CHAKRA BMV 60</button>
+                          </div>
+                        </div>
+                      </div> 
+                      <!-- /panel  1 -->
+                      <div class="panel">
+                        <div class="panel-heading active-panel">
+                          <h6 class="panel-title">
+                            <a data-toggle="collapse" data-parent="#accordion" href="#collapse2">
+                              Electro Mechanical</a>
+                          </h6>
+                        </div>
+                        <div id="collapse2" class="panel-collapse collapse in">
+                        <div class="panel-body">
+                          <button class="tablinks" onclick="openCity(event, '1')" id="em_1">Linear Electromechanical Actuators</button>
+                          <button class="tablinks" id="em_2" onclick="openCity(event, '2')">Rotary Electromechanical Actuators</button>
+                          <button class="tablinks" id="em_3" onclick="openCity(event, '3')">Linear Variable Differential Transformer</button>
+                          <button class="tablinks" id="em_4" onclick="openCity(event, '4')">BLDC Motors</button>
+                          
+                        </div>
+                      </div>
+                    </div> /panel 2
+                    <div class="panel">
+                      <div class="panel-heading" >
+                        <h6 class="panel-title">
+                          <a data-toggle="collapse" data-parent="#accordion" href="#collapse3">
+                            Electronics</a>
+                        </h6>
+                      </div>
+                      <div id="collapse3" class="panel-collapse collapse ">
+                        <div class="panel-body">
+                          <button class="tablinks" id="ece_1" onclick="window.location.href='electronics.html';" >Analog Controllers</button>
+                          <button class="tablinks" id="ece_2" onclick="window.location.href='electronics.html';"> Digital Controllers</button>
+                          <button class="tablinks" id="ece_3" onclick="window.location.href='electronics.html';"> DC-DC Converters</button>
+                        </div>
+                      </div>
+                    </div> 
+                    <!-- /panel 3 -->
+                  </div>
+                </div>
+              </div> 
+              <div id="1" class="tabcontent">
+                <div class="col-md-12 aboutsty">
+                  <h3>Linear Electromechanical Actuators</h3>
+                  <p>We design Ball Screw based linear mechanisms coupled to BLDC motors using LVDT / Potentiometer as position feedback for Linear Electro Mechanical Actuators.</p>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <img src="images/product/s21.png" style="width:65%">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="2" class="tabcontent">
+                <div class="col-md-12 aboutsty">
+                  <h3>Rotary Electromechanical Actuators</h3>
+                  <p>We design and develop Electro Mechanical Actuators (EMA) based on Planetary Gears and BLDC motors.</p>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <img src="images/product/p2.png">
+                    </div>
+                    <div class="col-md-6">
+                      <img src="images/product/m4.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="3" class="tabcontent">
+                <div class="col-md-12 aboutsty">
+                  <h3>Linear Variable Differential Transformer</h3>
+                  <p>We design and develop Linear Variable Differential Transformers (LVDTs) to be used primarily for automatic control systems or as mechanical motion sensors in measurement devices.</p>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <img src="images/product/m5.png">
+                    </div>
+                      <div class="col-md-6">
+                        <img src="images/product/m6.png">
+                      </div>
+                      <div class="col-md-3"></div>
+                      <div class="col-md-6">
+                        <img src="images/product/m7.png">
+                      </div>
+  
+                    </div>
+                  </div>
+                </div>
+  
+                <div id="4" class="tabcontent">
+                  <div class="col-md-12 aboutsty">
+  
+                    <h3>BLDC Motors</h3>
+                    <p>A brushless DC electric motor, also known as electronically commutated motor and synchronous DC motors, are synchronous motors powered by DC electricity via an inverter. The controller provides pulses of current to the motor windings that control the speed and torque of the motor.</p>
+                    <div class="row">
+                       
+                      <div class="col-md-4">
+                        <img src="images/product/bldc_1.png">
+                      </div>
+                      <div class="col-md-4">
+                        <img src="images/product/p1.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+  
+  
+  
+
+
+    <script src="js/jquery.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="js/appear.js"></script>
+    <script src="js/owl.js"></script>
+    <script src="js/wow.js"></script>
+    <script src="js/magnific-popup.min.js"></script>
+    <script src="js/validate.js"></script>
+    <script src="js/backToTop.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/cursor-script.js"></script>
+    <script src="js/script.js"></script>
+
+    <!-- [if lt IE 9
+    ]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script
+    ><![endif]--> 
+    <script src="js/respond.js"></script>
+
+    <!-- Js File_________________________________ -->
+
+		<!-- j Query -->
+		<script type="text/javascript" src="vendor/jquery.2.2.3.min.js"></script>
+
+		<!-- Bootstrap JS -->
+		<script type="text/javascript" src="vendor/bootstrap/bootstrap.min.js"></script>
+
+		<!-- Vendor js _________ -->
+		<!-- revolution -->
+		<script src="vendor/revolution/jquery.themepunch.tools.min.js"></script>
+		<script src="vendor/revolution/jquery.themepunch.revolution.min.js"></script>
+		<script type="text/javascript" src="vendor/revolution/revolution.extension.slideanims.min.js"></script>
+		<script type="text/javascript" src="vendor/revolution/revolution.extension.layeranimation.min.js"></script>
+		<script type="text/javascript" src="vendor/revolution/revolution.extension.navigation.min.js"></script>
+		<script type="text/javascript" src="vendor/revolution/revolution.extension.kenburn.min.js"></script>
+		<!-- menu  -->
+		<script type="text/javascript" src="vendor/menu/src/js/jquery.slimmenu.js"></script>
+		<script type="text/javascript" src="vendor/jquery.easing.1.3.js"></script>
+		<!-- fancy box -->
+		<script type="text/javascript" src="vendor/fancy-box/jquery.fancybox.pack.js"></script>
+		<!-- owl.carousel -->
+		<script type="text/javascript" src="vendor/owl-carousel/owl.carousel.min.js"></script>
+
+
+		<!-- Theme js -->
+		<script type="text/javascript" src="js/theme.js"></script>						    <script> var activeTab = 'mec_1';</script>
+		<script>
+      function openCity(evt, cityName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].style.display = "none";
+        }
+        tablinks = document.getElementsByClassName("tablinks");
+        for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+        document.getElementById(cityName).style.display = "block";
+        evt.currentTarget.className += " active";
+      }
+
+      // Get the element with id="defaultOpen" and click on it
+      document.getElementById(activeTab).click();
+    </script>
+  </div>
+</body>
+</html>
